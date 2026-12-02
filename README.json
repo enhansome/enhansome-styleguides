@@ -133,7 +133,7 @@
                 "open_issues": 7,
                 "owner": "necolas",
                 "repo": "idiomatic-css",
-                "stars": 6631,
+                "stars": 6630,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:23:26.678Z"
@@ -238,7 +238,7 @@
                 "open_issues": 170,
                 "owner": "airbnb",
                 "repo": "javascript",
-                "stars": 148022,
+                "stars": 148016,
                 "topics": [
                   "arrow-functions",
                   "es2015",
@@ -270,11 +270,11 @@
                 "id": 1663468,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T13:54:30Z",
-                "open_issues": 460,
+                "last_commit": "2026-12-02T15:53:46Z",
+                "open_issues": 455,
                 "owner": "mozilla",
                 "repo": "pdf.js",
-                "stars": 54209,
+                "stars": 54223,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:23:26.678Z"
@@ -295,7 +295,7 @@
                 "open_issues": 128,
                 "owner": "standard",
                 "repo": "standard",
-                "stars": 29429,
+                "stars": 29432,
                 "topics": [
                   "development",
                   "ecmascript",
@@ -419,7 +419,7 @@
                     "open_issues": 3,
                     "owner": "johnpapa",
                     "repo": "angular-styleguide",
-                    "stars": 23572,
+                    "stars": 23571,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:23:26.678Z"
@@ -816,7 +816,7 @@
                 "open_issues": 22,
                 "owner": "futurice",
                 "repo": "ios-good-practices",
-                "stars": 10977,
+                "stars": 10975,
                 "topics": [
                   "apple",
                   "architecture",
@@ -986,7 +986,7 @@
                 "open_issues": 13,
                 "owner": "wemake-services",
                 "repo": "wemake-python-styleguide",
-                "stars": 2954,
+                "stars": 2956,
                 "topics": [
                   "code-quality",
                   "flake8",
@@ -1050,7 +1050,7 @@
                 "open_issues": 17,
                 "owner": "airbnb",
                 "repo": "ruby",
-                "stars": 3884,
+                "stars": 3883,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:23:26.678Z"
@@ -1073,7 +1073,7 @@
                     "open_issues": 43,
                     "owner": "rubocop",
                     "repo": "rails-style-guide",
-                    "stars": 6502,
+                    "stars": 6501,
                     "topics": [
                       "rails",
                       "rubocop",
@@ -1149,11 +1149,11 @@
                 "id": 63729462,
                 "language": "Markdown",
                 "license": "MIT",
-                "last_commit": "2026-11-30T16:06:34Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T23:36:25Z",
+                "open_issues": 2,
                 "owner": "airbnb",
                 "repo": "swift",
-                "stars": 2769,
+                "stars": 2770,
                 "topics": [
                   "ios",
                   "naming-conventions",
@@ -1197,7 +1197,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:25:51.395Z",
+    "last_updated": "2026-12-02T16:15:14.589Z",
     "original_repository_info": {
       "archived": false,
       "description": ":clipboard: A list of styleguides",
